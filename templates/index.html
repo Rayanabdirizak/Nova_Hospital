@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Hospital | Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="logo">
+            <i class="fas fa-hospital-user"></i>
+            <span>NOVA</span>
+        </div>
+        <ul>
+            <li class="active"><i class="fas fa-chart-line"></i> Dashboard</li>
+            <li><i class="fas fa-user-injured"></i> Patients</li>
+            <li><i class="fas fa-calendar-check"></i> Appointments</li>
+            <li><i class="fas fa-pills"></i> Pharmacy</li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <header>
+            <h1>Hospital Overview</h1>
+            <div class="user-profile">Admin Mode</div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <i class="fas fa-bed"></i>
+                <div>
+                    <h3>124</h3>
+                    <p>Available Beds</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-user-md"></i>
+                <div>
+                    <h3>12</h3>
+                    <p>On-Duty Doctors</p>
+                </div>
+            </div>
+        </div>
+
+       <main class="content">
+    <section id="dashboard-section" class="page-section">
+        <h1>Hospital Overview</h1>
+        <div class="stats-grid">
+            <div class="stat-card"><i class="fas fa-bed"></i><h3>124</h3><p>Available Beds</p></div>
+        </div>
+    </section>
+
+    <section id="patients-section" class="page-section" style="display:none;">
+        <h1>Patient Directory</h1>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Name</th><th>Status</th></tr>
+            </thead>
+            <tbody id="patientData"></tbody>
+        </table>
+    </section>
+</main>
+    </main>
+
+   <script src="script.js" defer></script>
+</body>
+</html>
